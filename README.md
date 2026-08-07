@@ -8,7 +8,7 @@ Dies ist mein erstes Übungs-Repository auf GitHub. Hier lerne ich, wie man
 Dieses Repo dient als Sandkasten zum Ausprobieren von Git und GitHub. Man
 kann hier zum Beispiel:
 
-- Neue Branches anlgen
+- Neue Branches anlegen
 - Änderungen committen
 - Pull Requests öffnen und mergen
 
